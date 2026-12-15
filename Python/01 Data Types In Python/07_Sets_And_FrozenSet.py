@@ -252,3 +252,6 @@ print(f" Frozenset created from a list : {from_list}")
 # A mutable set cannot be used as a dictionary key or as an item in another set.
 # The following code raises TypeError:
 # invalid_set = {frozenset({"Apple"}), {"Banana"}}
+
+
+## python ".\python\01 Data Types In Python\07_Sets_And_FrozenSet.py"
